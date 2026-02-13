@@ -1,0 +1,5 @@
+# Netlify redirects for multi-page SRM application
+# No catch-all redirect - let Netlify serve HTML files directly
+/address-update  /address-update.html  200
+/cash-deposit  /cash-deposit.html  200
+/*  /index.html  200

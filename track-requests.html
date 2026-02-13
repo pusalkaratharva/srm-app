@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>SRM - Track Requests</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="manifest" href="manifest.json?v=2">
+    <link rel="icon" href="assets/icons/srm-icon.png?v=2">
+    <link rel="apple-touch-icon" href="assets/icons/srm-icon.png?v=2">
+    <meta name="theme-color" content="#6a1b9a">
+    <!-- Lucide Icons Library -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="app-wrapper">
+        <!-- Fixed Header -->
+        <header class="header-fixed">
+            <div class="header-inner">
+                <div class="customer-info">
+                    <div class="customer-name">Atharva Pusalkar</div>
+                    <div class="customer-email">atharva.pusalkar@newgensoft.com</div>
+                    <div class="customer-contact">+91 <span id="contactNumber">9876543210</span></div>
+                </div>
+                <button id="logoutBtn" class="logout-btn" title="Logout">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+                        <polyline points="16 17 21 12 16 7"></polyline>
+                        <line x1="21" y1="12" x2="9" y2="12"></line>
+                    </svg>
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <h2 class="content-title">Track Requests</h2>
+            
+            <!-- Status Filter Pills -->
+            <div class="filter-pills">
+                <button class="filter-pill active" data-filter="all">All</button>
+                <button class="filter-pill" data-filter="Draft">Draft</button>
+                <button class="filter-pill" data-filter="Pending">Pending</button>
+                <button class="filter-pill" data-filter="Closed">Closed</button>
+            </div>
+
+            <!-- Requests List -->
+            <div class="requests-list" id="requestsList">
+                <!-- Service request tiles will be rendered here -->
+            </div>
+
+            <!-- Empty State -->
+            <div class="empty-state" id="emptyState" style="display: none;">
+                <div class="empty-state-icon">📋</div>
+                <div class="empty-state-title">No Requests Found</div>
+                <div class="empty-state-message">You haven't raised any service requests yet.</div>
+                <a href="submit-request.html" class="btn btn-primary" style="margin-top: 20px;">Submit New Request</a>
+            </div>
+        </main>
+
+        <!-- Fixed Bottom Button -->
+        <div class="bottom-button-fixed">
+            <a href="landing.html" class="btn btn-secondary btn-full">Back to Dashboard</a>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+    <script src="js/track-requests.js"></script>
+</body>
+</html>

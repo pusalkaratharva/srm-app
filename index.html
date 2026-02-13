@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>SRM - Service Request Management</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="manifest" href="manifest.json?v=2">
+    <link rel="icon" href="assets/icons/srm-icon.png?v=2">
+    <link rel="apple-touch-icon" href="assets/icons/srm-icon.png?v=2">
+    <meta name="theme-color" content="#6a1b9a">
+</head>
+<body>
+    <div class="login-container">
+        <!-- Illustration Section -->
+        <div class="illustration-section">
+            <svg class="illustration" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" style="stop-color:#6A1B9A;stop-opacity:0.1"/>
+                        <stop offset="100%" style="stop-color:#8E24AA;stop-opacity:0.1"/>
+                    </linearGradient>
+                </defs>
+                <!-- Background -->
+                <circle cx="120" cy="120" r="110" fill="url(#bgGrad)"/>
+                <!-- Document -->
+                <g transform="translate(60, 50)">
+                    <rect x="0" y="0" width="120" height="140" rx="8" fill="none" stroke="#6A1B9A" stroke-width="2.5"/>
+                    <!-- Lines -->
+                    <line x1="15" y1="25" x2="105" y2="25" stroke="#6A1B9A" stroke-width="2"/>
+                    <line x1="15" y1="45" x2="105" y2="45" stroke="#6A1B9A" stroke-width="2"/>
+                    <line x1="15" y1="65" x2="85" y2="65" stroke="#6A1B9A" stroke-width="2"/>
+                    <!-- Check Circle -->
+                    <circle cx="95" cy="110" r="25" fill="#6A1B9A"/>
+                    <path d="M85 110 L95 120 L110 100" stroke="white" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+            </svg>
+        </div>
+
+        <!-- Form Section -->
+        <div class="form-section">
+            <h1 class="form-title">Service Request Management</h1>
+            <p class="form-subtitle">Enter your details to proceed</p>
+
+            <!-- ID Type Selector -->
+            <div class="form-group">
+                <label for="idType" class="form-label">ID Type</label>
+                <div class="custom-select-wrapper">
+                    <select id="idType" class="custom-select">
+                        <option value="mobile">Mobile Number</option>
+                        <option value="customer">Customer ID</option>
+                    </select>
+                    <svg class="select-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- ID Value Input -->
+            <div class="form-group">
+                <label for="idValue" class="form-label">Enter Details</label>
+                <input 
+                    type="text" 
+                    id="idValue" 
+                    class="form-input" 
+                    placeholder="Enter Mobile Number"
+                    inputmode="numeric"
+                    maxlength="10"
+                >
+                <span class="input-hint" id="inputHint">10 digits required</span>
+            </div>
+
+            <!-- Send OTP Button -->
+            <button id="sendOtpBtn" class="btn btn-primary btn-full" disabled>Send OTP</button>
+
+            <!-- OTP Section (Hidden) -->
+            <div id="otpSection" class="otp-section hidden">
+                <h2 class="otp-title">Verify OTP</h2>
+                <p class="otp-subtitle">Enter the 6-digit code sent to your contact</p>
+
+                <!-- OTP Inputs -->
+                <div class="otp-grid">
+                    <input type="text" class="otp-digit" maxlength="1" inputmode="numeric" data-index="0" aria-label="OTP digit 1">
+                    <input type="text" class="otp-digit" maxlength="1" inputmode="numeric" data-index="1" aria-label="OTP digit 2">
+                    <input type="text" class="otp-digit" maxlength="1" inputmode="numeric" data-index="2" aria-label="OTP digit 3">
+                    <input type="text" class="otp-digit" maxlength="1" inputmode="numeric" data-index="3" aria-label="OTP digit 4">
+                    <input type="text" class="otp-digit" maxlength="1" inputmode="numeric" data-index="4" aria-label="OTP digit 5">
+                    <input type="text" class="otp-digit" maxlength="1" inputmode="numeric" data-index="5" aria-label="OTP digit 6">
+                </div>
+
+                <!-- Resend Option -->
+                <div class="otp-footer">
+                    <p class="resend-text">Didn't receive code? <button id="resendBtn" class="resend-btn">Resend OTP</button></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Fixed Bottom Button -->
+        <div class="bottom-button-fixed hidden" id="bottomButton">
+            <button id="submitOtpBtn" class="btn btn-primary btn-full" disabled>Submit OTP</button>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

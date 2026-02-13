@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>SRM - Submit Request</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="manifest" href="manifest.json?v=2">
+    <link rel="icon" href="assets/icons/srm-icon.png?v=2">
+    <link rel="apple-touch-icon" href="assets/icons/srm-icon.png?v=2">
+    <meta name="theme-color" content="#6a1b9a">
+    <!-- Lucide Icons Library -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="app-wrapper">
+        <!-- Fixed Header -->
+        <header class="header-fixed">
+            <div class="header-inner">
+                <div class="customer-info">
+                    <div class="customer-name">Atharva Pusalkar</div>
+                    <div class="customer-email">atharva.pusalkar@newgensoft.com</div>
+                    <div class="customer-contact">+91 <span id="contactNumber">9876543210</span></div>
+                </div>
+                <button id="logoutBtn" class="logout-btn" title="Logout">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+                        <polyline points="16 17 21 12 16 7"></polyline>
+                        <line x1="21" y1="12" x2="9" y2="12"></line>
+                    </svg>
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <h2 class="content-title">Select Category</h2>
+            
+            <div class="tiles-grid">
+                <!-- Account Maintenance -->
+                <a href="category.html?type=account" class="tile-link">
+                    <div class="tile">
+                        <i data-lucide="settings" class="tile-icon"></i>
+                        <div class="tile-label">Account Maintenance</div>
+                    </div>
+                </a>
+
+                <!-- Loan -->
+                <a href="category.html?type=loan" class="tile-link">
+                    <div class="tile">
+                        <i data-lucide="banknote" class="tile-icon"></i>
+                        <div class="tile-label">Loan</div>
+                    </div>
+                </a>
+
+                <!-- Cards -->
+                <a href="category.html?type=cards" class="tile-link">
+                    <div class="tile">
+                        <i data-lucide="credit-card" class="tile-icon"></i>
+                        <div class="tile-label">Cards</div>
+                    </div>
+                </a>
+
+                <!-- Deposits -->
+                <a href="category.html?type=deposits" class="tile-link">
+                    <div class="tile">
+                        <i data-lucide="wallet" class="tile-icon"></i>
+                        <div class="tile-label">Deposits</div>
+                    </div>
+                </a>
+
+                <!-- Payments -->
+                <a href="category.html?type=payments" class="tile-link">
+                    <div class="tile">
+                        <i data-lucide="arrow-left-right" class="tile-icon"></i>
+                        <div class="tile-label">Payments</div>
+                    </div>
+                </a>
+
+                <!-- Other Requests -->
+                <a href="category.html?type=other" class="tile-link">
+                    <div class="tile">
+                        <i data-lucide="layers" class="tile-icon"></i>
+                        <div class="tile-label">Other Requests</div>
+                    </div>
+                </a>
+            </div>
+        </main>
+
+        <!-- Fixed Bottom Button -->
+        <div class="bottom-button-fixed">
+            <a href="landing.html" class="btn btn-secondary btn-full">Back to Dashboard</a>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
